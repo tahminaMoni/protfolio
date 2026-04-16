@@ -1,0 +1,146 @@
+:root {
+  --bs-body-bg: #f4f6fb;
+  --bs-body-color: #1f2937;
+  --bs-primary: #0d6efd;
+  --bs-secondary: #6c757d;
+  --bs-light: #ffffff;
+  --bs-dark: #111827;
+  --bs-card-bg: #ffffff;
+  --bs-border-color: rgba(15, 23, 42, 0.08);
+  color-scheme: light;
+  font-family: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+}
+header .navbar {
+  background-color: #0d6efd !important;
+  border-bottom: none;
+}
+.navbar-brand {
+  letter-spacing: 0.06em;
+  color: #ffffff !important;
+}
+header .navbar .nav-link {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-weight: 500;
+}
+header .navbar .nav-link.active,
+header .navbar .nav-link:hover {
+  color: #ffffff !important;
+}
+.hero-section {
+  min-height: 70vh;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+.hero-section .display-5 {
+  font-weight: 700;
+}
+.hero-section .lead {
+  max-width: 42rem;
+}
+.btn-primary {
+  background: linear-gradient(135deg, #3366ff 0%, #0d6efd 100%);
+  border: none;
+}
+.btn-primary:hover {
+  background: linear-gradient(135deg, #274eda 0%, #0a58ca 100%);
+}
+..hero-section .img-fluid {
+  max-width: 360px;
+}
+.about-preview .img-fluid,
+.hero-section .img-fluid {
+  transition: transform .3s ease;
+}
+.about-preview .img-fluid:hover,
+.hero-section .img-fluid:hover {
+  transform: translateY(-6px);
+}
+.about-preview {
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+}
+.skill-card h6 {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.progress {
+  border-radius: 1rem;
+}
+.progress-bar {
+  border-radius: 1rem;
+}
+.page-header {
+  background: linear-gradient(135deg, #0d6efd 0%, #3b82f6 100%);
+  color: #ffffff;
+  overflow: hidden;
+}
+.page-header .container {
+  position: relative;
+  z-index: 1;
+}
+.page-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.15), rgba(15, 23, 42, 0.35));
+}
+.page-header h1,
+.page-header p {
+  position: relative;
+  z-index: 2;
+}
+.page-header p {
+  max-width: 40rem;
+}
+.skill-card,
+.card {
+  border: 1px solid var(--bs-border-color);
+  border-radius: 1.25rem;
+  background: var(--bs-card-bg);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.skill-card:hover,
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+}
+.skill-card {
+  min-height: 180px;
+}
+.project-grid .card-img-top {
+  object-fit: cover;
+  height: 230px;
+}
+.contact-form .card,
+.pricing-plan .card {
+  border: none;
+}
+.footer {
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
+}
+.footer a {
+  color: var(--bs-light);
+}
+.footer a:hover {
+  color: #ffffff;
+}
+@media (max-width: 767.98px) {
+  .hero-section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  .page-header {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  .project-grid .card-img-top {
+    height: 200px;
+  }
+}
